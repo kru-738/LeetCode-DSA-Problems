@@ -22,4 +22,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0176-second-highest-salary) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
