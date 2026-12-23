@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0202-happy-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -34,4 +35,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0070-climbing-stairs) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/kru-738/LeetCode-DSA-Problems/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
